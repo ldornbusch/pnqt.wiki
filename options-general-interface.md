@@ -3,7 +3,7 @@
 **Tools > Options > General > Interface** sets the language, where the Open dialog starts, how the Find dialog behaves, and which extra bars each document window shows.
 
 ### Language and file dialogs
-**Language** chooses the language of the help: the system's, English or German; the menus and dialogs are not translated yet. With **Open dialog should start in the directory of the current file.** on, **File > Open** starts in the active document's folder; otherwise it starts where you were last.
+**Language** chooses the language of PN-Qt: the system's, English or German. The help switches at once, the menus and dialogs at the next start. With **Open dialog should start in the directory of the current file.** on, **File > Open** starts in the active document's folder; otherwise it starts where you were last.
 
 ### Find dialog
 **Hide when "Find Next" is clicked.** closes the [Find dialog](dialogs-find) after **Find Next** so that it doesn't cover the match; F3 then finds the next one. **Semi-transparent when not active.** makes the dialog see-through while you work in the editor.

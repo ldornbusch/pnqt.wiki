@@ -1,0 +1,26 @@
+# View menu
+
+The View menu decides what you see: which bars and panes are shown, how the active document is displayed, and whether PN-Qt looks light or dark. It also holds the bookmark and folding commands for finding your way around a long file. The display commands change only the active window; **Tools > Options > General > Defaults** sets them for new windows.
+
+![The View menu](images/en/images/menus/view.png)
+
+### Bars and panes
+**Toolbar** and **Status Bar** show or hide the two bars; **Tools > Customize Toolbar** chooses the buttons. **Windows** lists the docking panes, each of which you can dock at any edge, stack with others as tabs, or float: [Project](panes-projects) (Alt+F6), [Text Clips](panes-text-clips) (Alt+F7), [Find Results](panes-find-results) (Alt+F8), [Tags](panes-tags) (Alt+F9), [Scripts](panes-scripts) (Alt+F10), [File Browser](panes-file-browser) and [Open Files](panes-open-files). **Current Editor** (Shift+Esc) puts the keyboard focus back into the document after working in a pane.
+
+### Output
+**Output** (F8) shows or hides the [Output pane](panes-output), where tools show what they print; double-click an error message there to jump to its line. **Individual Output** (Shift+F8) shows the active window's own output area below its text, for tools that write to that window.
+
+### Focus Mode
+**Focus Mode** (Ctrl+Shift+F11) fills the screen with your documents, without window frame, menus and bars. Press Alt or move the mouse to the top edge to reach the menu; Esc brings everything back as it was.
+
+### How the document is shown
+**Line Numbers** shows the numbers on the left, **Mark WhiteSpace** makes spaces and tabs visible as dots and arrows, and **Line End Markers** shows the line ends as small CR, LF or CRLF labels. **Syntax Highlighting** turns the colours of the document's scheme on or off, and **Word Wrap** wraps long lines at the window edge instead of scrolling sideways. **Minimap** adds a small overview of the whole file at the right edge, with the visible part shaded; click or drag in it to scroll. **Zoom In** (Ctrl++) and **Zoom Out** (Ctrl+-) make the text bigger or smaller.
+
+### Bookmarks
+**Toggle Bookmark** (Ctrl+F2) sets or removes a bookmark on the line with the caret, **Next Bookmark** (F2) and **Previous Bookmark** (Shift+F2) jump between the bookmarks of the document, and **Clear Bookmarks** removes them all. For numbered bookmarks, press Ctrl+K and a digit to set one and Ctrl+Q and the digit to jump back to it.
+
+### Folding
+Folding hides a block, such as a function body, behind its first line. **Toggle Fold** (Ctrl+*) folds or unfolds the block at the caret, **Collapse All Folds** (Ctrl+Alt+-) folds every block for a quick overview, and **Expand All Folds** (Ctrl+Alt++) opens them all again. The marks in the left margin do the same with the mouse.
+
+### Scheme and night mode
+**Change Scheme** lists all languages; pick one to highlight the active document as that language, for example when a file has an unusual extension. **Night Mode > Follow System** uses the dark look whenever your desktop does, **Light** and **Night** fix one look, and **Toggle Night Mode** (Ctrl+Alt+N) switches between them. Both are explained in [Schemes and themes](guides-schemes-and-themes).

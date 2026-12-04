@@ -1,0 +1,15 @@
+# File changed and write-protected files
+
+Two questions PN-Qt asks about files on disk: when another program has changed an open file, and when a file cannot be saved because it is write-protected.
+
+## File Changed
+
+PN-Qt notices when a file you have open was changed by another program, for example by version control or a tool. It checks when you come back to PN-Qt, when you switch to the window and when a tool has finished.
+
+**Yes** reloads the file from disk. Your caret and scroll position stay, and the reload is one undo step, so **Edit > Undo** brings your old text back. **No** keeps your text as it is; the document is then marked as changed, because it no longer matches the file, and saving it overwrites the other program's changes.
+
+Tick **Do not check for updates to this file** to stop the question for this file until you close it, which is useful for log files that change all the time.
+
+## Saving a write-protected file
+
+This question appears when you save a file that is write-protected on disk, so PN-Qt cannot write to it. **Save As** saves your text under another name or in another folder instead and leaves the original file untouched. **Overwrite** removes the write protection and saves over the file; if that is not allowed either, PN-Qt offers **Save As**. **Cancel** does not save, and your changes stay in the editor.

@@ -1,0 +1,12 @@
+# Interface
+
+**Tools > Options > General > Interface** sets the language, where the Open dialog starts, how the Find dialog behaves, and which extra bars each document window shows.
+
+### Language and file dialogs
+**Language** chooses the language of the help: the system's, English or German; the menus and dialogs are not translated yet. With **Open dialog should start in the directory of the current file.** on, **File > Open** starts in the active document's folder; otherwise it starts where you were last.
+
+### Find dialog
+**Hide when "Find Next" is clicked.** closes the [Find dialog](dialogs-find) after **Find Next** so that it doesn't cover the match; F3 then finds the next one. **Semi-transparent when not active.** makes the dialog see-through while you work in the editor.
+
+### Mini toolbar and command bar
+**Show Mini Editor Toolbar** shows a row of small buttons at the bottom of each document window for highlighting, word wrap, line numbers, whitespace, line endings, the minimap and write protection ([The document window](windows-document-window)). **Enable Command Bar** keeps the [command bar](windows-command-bar) visible there; Alt+X opens it even when this is off.

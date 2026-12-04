@@ -1,0 +1,9 @@
+# Window Background
+
+**Tools > Options > Fonts and Colours > Window Background** sets what you see behind the document windows when they don't fill the main window. Light and night mode each have their own settings, side by side.
+
+### Colours
+**Background** is a gradient in the theme's colours, the plain theme colour, a gradient in colours you choose, or an image. For your own gradient, **First colour** and **Second colour** are where it starts and ends (empty uses the theme's colour), and **Direction** runs it top to bottom, left to right, diagonally, or outwards from the centre.
+
+### Image
+**Image** is the picture to show, in a common format such as PNG, JPEG or SVG; for night mode a darker one usually fits better. **Placement** fills the area and crops the edges, stretches the picture, centres it, or repeats it as tiles, and **Dim** fades it toward the theme's background colour so the document windows stand out.

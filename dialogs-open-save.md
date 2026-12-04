@@ -1,0 +1,21 @@
+# Open and Save As
+
+**File > Open** (Ctrl+O) and **File > Save As** use the usual file dialogs with one extra list each: the encoding when opening, and the line endings when saving.
+
+## Open
+
+Select one or more files and click **Open**; each one opens in its own window. **Files of type** shows *All Files* or only the files of one language, such as `C / C++ (*.c *.cpp *.h ...)`; there is one entry for every scheme, built from the file types the scheme knows.
+
+![The Open dialog](images/en/images/dialogs/open.png)
+
+### Encoding
+*Automatic* finds the encoding for you: from the byte order mark if the file has one, else UTF-8 if the text is valid UTF-8, else ANSI. If a file shows strange characters, open it again with the right encoding chosen here. See [Encodings](guides-encodings).
+
+## Save As
+
+Saves the document under a new name or in another folder; a new, unsaved document gets this dialog the first time you save it. **Files of type** is the same list as in the Open dialog and filters which files you see in the folder.
+
+![The Save As dialog](images/en/images/dialogs/save-as.png)
+
+### File Format
+*No change to the file format* keeps the document's line endings. The other entries convert them to Windows (CR+LF), Unix (LF) or Macintosh (CR) before saving, for example when a file goes to another system.

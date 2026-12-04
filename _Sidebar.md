@@ -1,18 +1,5 @@
 - [PN-Qt Help](Home)
 
-**Guides**
-
-- [Projects, project groups and magic folders](guides-projects)
-- [Encodings and line endings](guides-encodings)
-- [Regular expressions](guides-regular-expressions)
-- [Sessions: picking up where you left off](guides-sessions)
-- [Tools, scripts and macros](guides-tools-and-scripts)
-- [Text clips](guides-text-clips)
-- [Schemes, themes and night mode](guides-schemes-and-themes)
-- [Comparing files and the window overlay](guides-compare-and-overlay)
-- [Working with an AI assistant](guides-ai-assistant)
-- [Keyboard shortcuts and commands](guides-keyboard-and-commands)
-
 **Menus**
 
 - [File menu](menus-file)
@@ -87,3 +74,16 @@
 - [Tools](options-tools)
 - [Visual Help](options-editor-visualHelp)
 - [Window Background](options-styles-background)
+
+**Guides**
+
+- [Projects, project groups and magic folders](guides-projects)
+- [Encodings and line endings](guides-encodings)
+- [Regular expressions](guides-regular-expressions)
+- [Sessions: picking up where you left off](guides-sessions)
+- [Tools, scripts and macros](guides-tools-and-scripts)
+- [Text clips](guides-text-clips)
+- [Schemes, themes and night mode](guides-schemes-and-themes)
+- [Comparing files and the window overlay](guides-compare-and-overlay)
+- [Working with an AI assistant](guides-ai-assistant)
+- [Keyboard shortcuts and commands](guides-keyboard-and-commands)

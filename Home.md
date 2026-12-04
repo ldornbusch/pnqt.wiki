@@ -8,11 +8,11 @@ F1 anywhere shows the help for what you are on: the highlighted menu item, the c
 
 ## What is in here
 
-- **Guides** explain the bigger ideas with examples: [projects](guides-projects), [encodings](guides-encodings), [regular expressions](guides-regular-expressions), [sessions](guides-sessions), [tools and scripts](guides-tools-and-scripts), [text clips](guides-text-clips), [schemes and themes](guides-schemes-and-themes), [comparing files](guides-compare-and-overlay), [working with an AI assistant](guides-ai-assistant) and [keyboard and commands](guides-keyboard-and-commands).
 - **Menus**: every command, menu by menu: [File](menus-file), [Edit](menus-edit), [Search](menus-search), [View](menus-view), [Tools](menus-tools), [Window](menus-window), [Help](menus-help).
 - **Dialogs**: what each dialog is for and how to fill it in, for example [Find and Replace](dialogs-find) or [Options](dialogs-options).
 - **Panes**: the docking windows, such as [Projects](panes-projects), [Output](panes-output) and [Tags](panes-tags).
 - **Windows and bars**: the [document window](windows-document-window), the [toolbar and status bar](windows-toolbar-and-status-bar), the [command bar](windows-command-bar) and more.
 - **Options**: every setting in **Tools > Options**, page by page, starting with [General](options-general).
+- **Guides**: the bigger ideas, with examples: [projects](guides-projects), [encodings](guides-encodings), [regular expressions](guides-regular-expressions), [sessions](guides-sessions), [tools and scripts](guides-tools-and-scripts), [text clips](guides-text-clips), [schemes and themes](guides-schemes-and-themes), [comparing files](guides-compare-and-overlay), [working with an AI assistant](guides-ai-assistant) and [keyboard and commands](guides-keyboard-and-commands).
 
 The pages are kept short; the guides have the details.

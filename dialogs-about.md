@@ -1,3 +1,3 @@
 # About
 
-**Help > About Programmer's Notepad** shows the current version and licence of the app.
+**Help > About PN-Qt** shows the current version and licence of the app.

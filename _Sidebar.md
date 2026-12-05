@@ -89,6 +89,7 @@
 - [Working with an AI assistant](guides-ai-assistant)
 - [Keyboard shortcuts and commands](guides-keyboard-and-commands)
 - [Following log files and changes](guides-follow-mode)
+- [Looking at the bytes](guides-byte-view)
 
 <details><summary>Deutsch</summary>
 
@@ -183,5 +184,6 @@
 - [Mit einem KI-Assistenten arbeiten](de-guides-ai-assistant)
 - [Tastenkürzel und Befehle](de-guides-keyboard-and-commands)
 - [Logdateien und Änderungen verfolgen](de-guides-follow-mode)
+- [Die Bytes ansehen](de-guides-byte-view)
 
 </details>

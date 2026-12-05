@@ -3,7 +3,7 @@
 **Tools > Options > General > Defaults** sets what new documents and windows start with. Files you open keep their own line endings and encoding, and the **View** menu changes most of these for the active window only.
 
 ### What new windows show
-**Show Line Numbers** and **Word-Wrap** switch on line numbers and the wrapping of long lines, **Visible Line Endings** shows the CR and LF characters, and **Visible Whitespace Characters** shows spaces as dots and tabs as arrows. **Show the minimap in new windows** adds the small overview of the whole document at the right edge, and **Width** sets how wide it is, in pixels.
+**Show Line Numbers** and **Word-Wrap** switch on line numbers and the wrapping of long lines, **Visible Line Endings** shows the CR and LF characters, and **Visible Whitespace Characters** shows spaces as dots and tabs as arrows. **Show the minimap in new windows** adds the small overview of the whole document at the right edge, and **Width** sets how wide it is, in pixels. **Bytes per row** is how many bytes a row of **View > Byte View** shows.
 
 ### Tabs and indentation
 **Use the tab character for indentation** indents with tabs instead of spaces, and **Tab Width** sets how many columns a tab takes and how far one indentation step goes. A language can have its own setting under **Fonts and Colours > [Advanced](options-styles-advanced)**.

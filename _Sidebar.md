@@ -87,6 +87,7 @@
 - [Comparing files and the window overlay](guides-compare-and-overlay)
 - [Working with an AI assistant](guides-ai-assistant)
 - [Keyboard shortcuts and commands](guides-keyboard-and-commands)
+- [Following log files and changes](guides-follow-mode)
 
 <details><summary>Deutsch</summary>
 
@@ -179,5 +180,6 @@
 - [Dateien vergleichen und Fenster überlagern](de-guides-compare-and-overlay)
 - [Mit einem KI-Assistenten arbeiten](de-guides-ai-assistant)
 - [Tastenkürzel und Befehle](de-guides-keyboard-and-commands)
+- [Logdateien und Änderungen verfolgen](de-guides-follow-mode)
 
 </details>

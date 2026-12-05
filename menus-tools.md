@@ -7,6 +7,9 @@ The Tools menu connects the editor to the outside world: your own tools such as 
 ### Line endings and tabs
 The tick under **Line Endings** shows the kind of line break the active document uses, which is also what Enter inserts: **Windows (CRLF)**, **Unix (LF)** as on Linux and macOS, or **Macintosh (CR)** from old Macs. With **Convert Automatically** ticked, picking another one also converts the line breaks already in the document; without it, only new lines get the new ending. **Use Tabs** decides whether the Tab key and automatic indentation insert tab characters or spaces.
 
+### Fix Characters
+**Fix Characters** repairs what you can't see in the text, in the selection or, without one, the whole document, as one step that Ctrl+Z undoes: **Replace Unusual Spaces** makes non-breaking spaces plain ones, **Remove Invisible Characters** removes zero-width characters, soft hyphens and direction controls, and **Replace Look-Alikes with ASCII** turns curly quotes, dashes and Cyrillic letters inside Latin words into plain ASCII. The next three handle bytes that are not valid UTF-8: replace them with `�`, remove them, or read them as ANSI, the usual case when a Latin-1 `é` ended up in a UTF-8 file. **Normalize Line Endings** gives every line the document's line ending. See [Looking at the bytes](guides-byte-view).
+
 ### Tools, scripts and macros
 **Add Tools** opens the [Tools](dialogs-tools) dialog, where you set up external tools; they appear in this menu above it, the global ones and those for the active document's scheme, and **Stop Tools** (Ctrl+Shift+K) stops any that are still running. **Record Script** records what you type and the commands you use, and **Stop Recording** ends the recording and asks for a name (Cancel throws it away). Recorded macros and your scripts are listed under **Scripts**, ready to run on the active document, and in the [Scripts pane](panes-scripts).
 

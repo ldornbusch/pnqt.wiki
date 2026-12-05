@@ -8,6 +8,7 @@ de-dialogs-customize-toolbar.md
 de-dialogs-file-changed.md
 de-dialogs-file-properties.md
 de-dialogs-find.md
+de-dialogs-highlight-patterns.md
 de-dialogs-jump-to.md
 de-dialogs-new-project.md
 de-dialogs-open-save.md
@@ -79,6 +80,7 @@ dialogs-customize-toolbar.md
 dialogs-file-changed.md
 dialogs-file-properties.md
 dialogs-find.md
+dialogs-highlight-patterns.md
 dialogs-jump-to.md
 dialogs-new-project.md
 dialogs-open-save.md
@@ -103,6 +105,7 @@ guides-tools-and-scripts.md
 images/de/images/dialogs/compare.png
 images/de/images/dialogs/customize-toolbar.png
 images/de/images/dialogs/file-properties.png
+images/de/images/dialogs/highlight-patterns.png
 images/de/images/dialogs/jump-to.png
 images/de/images/dialogs/magic-folder-properties.png
 images/de/images/dialogs/new-project.png
@@ -126,6 +129,7 @@ images/de/images/menus/window.png
 images/en/images/dialogs/compare.png
 images/en/images/dialogs/customize-toolbar.png
 images/en/images/dialogs/file-properties.png
+images/en/images/dialogs/highlight-patterns.png
 images/en/images/dialogs/jump-to.png
 images/en/images/dialogs/magic-folder-properties.png
 images/en/images/dialogs/new-project.png

@@ -8,6 +8,9 @@
 ### Aktuelle Zeile
 **Aktuelle Zeile hervorheben** gibt der Zeile mit dem Cursor eine Hintergrundfarbe, die Sie unter **Schriftarten und Farben > Basisstil-Einstellungen > Aktuelle Zeile** einstellen. **Hervorhebungsfarbe überblenden** zeichnet sie durchscheinend, sodass eine Auswahl sichtbar bleibt, und **Alpha** legt ihre Stärke fest, von 0 (unsichtbar) bis 255 (deckend).
 
+### Zeichen markieren
+**Zeichen markieren** markiert Zeichen, die man nicht von anderen unterscheiden oder gar nicht sehen kann: Mit **Verdächtige** erhalten geschützte Leerzeichen, typografische Anführungszeichen und Striche im Code, kyrillische oder griechische Buchstaben in lateinischen Wörtern, Steuerzeichen und ungültige Bytes einen farbigen Kasten, und unsichtbare wie ein Leerzeichen ohne Breite erscheinen als kleine Beschriftung (**ZWSP**). **Alle Nicht-ASCII-Zeichen** markiert jedes Zeichen außerhalb von reinem ASCII. Siehe [Die Bytes ansehen](de-guides-byte-view).
+
 ### Zeilenabstand und lange Zeilen
 **Zeilenabstand** fügt über (**Oben**) und unter (**Unten**) jeder Zeile Platz in Pixeln hinzu. **Hilfen für lange Zeilen** markieren Zeilen, die über die **Rechteste Spalte** (standardmäßig 76) hinausgehen, entweder mit einer senkrechten Linie an dieser Spalte oder mit einem anderen Hintergrund für den Text dahinter.
 

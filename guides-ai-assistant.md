@@ -16,7 +16,7 @@ Choose in **Tools > Options > [MCP Server](options-mcp)**:
 
 With **Full control**, **Ask before each change** is ticked unless you turn it off. Then every edit, save, command or setting change waits until you answer a question that shows what the assistant wants to do: **Allow**, **Deny**, or allow that one kind of change until you restart PN-Qt. **Deny** is what the Enter key does, so a question that pops up while you type is not allowed by accident.
 
-Keep in mind what the levels mean. While the server is on, programs started by you on this computer can connect. They need a token that PN-Qt keeps in a file only you can read, so other users of the computer cannot. **Read only** lets the assistant read any file you can read, not just the open ones. **Full control** is as much as a terminal: the assistant can save files anywhere, change settings and run your tools, so give it only to an assistant you would also let type into your shell.
+Keep in mind what the levels mean. While the server is on, every program you run on this computer can connect, not only the assistant you have in mind. They need a token that PN-Qt keeps in a file only you can read, so other users of the computer cannot. **Read only** lets the assistant read any file you can read, not just the open ones. **Full control** is as much as a terminal: the assistant can save files anywhere, change settings and run your tools, so give it only to an assistant you would also let type into your shell.
 
 Whatever the setting, each edit by the assistant is one step in the editor's **Undo**, and nothing is saved to disk until the assistant asks to save. The assistant can never change the MCP settings themselves. While the server runs, the status bar shows **MCP**, which lights up briefly whenever the assistant does something.
 
@@ -51,14 +51,14 @@ If port 7591 is taken on your computer, change **Port** on the same Options page
 - *"Rename `cfg` to `config` in this file."* With **Full control** the change appears in your window, and Ctrl+Z takes it back.
 - *"Show me what you changed."* It opens a [Diff Result](guides-compare-and-overlay) window with its edits.
 - *"Run the Build tool and fix the first error."* It runs your user tools and reads the **Output** pane.
-- *"Why does this script fail with `bad interpreter`?"* It looks at the bytes of the file, finds the Windows line endings or a byte order mark, shows them to you in the [Byte View](guides-byte-view) and can fix them.
+- *"Why does this script fail with `bad interpreter`?"* It looks at the bytes of the file, finds the Windows line endings or a byte order mark, and, with **Full control**, shows them to you in the [Byte View](guides-byte-view) and fixes them.
 - *"Watch the server log while I try this and tell me what goes wrong."* It [follows the file](guides-follow-mode) and reads only the lines that are new since it last looked.
 
 Lines the assistant changes light up briefly and fade back, like changes from outside (**Options > General > Visual Help**), so you see at a glance where it edited.
 
 ## Show Me How
 
-You can also ask the assistant how to do something in PN-Qt itself, for example *"How do I turn on word wrap for all new windows?"*. Instead of describing the menus, it can point at them: the real menu items and Options controls are highlighted with numbered steps, and the guide moves on as you follow them. With **Full control** it can even do the steps for you while you watch. The same guide is available without an assistant in **Help > Show Me How...** (Shift+F1); see [Show Me How](dialogs-show-me-how).
+You can also ask the assistant how to do something in PN-Qt itself, for example *"How do I turn on word wrap for all new windows?"*. Instead of describing the menus, it can point at them: the real menu items and Options controls are highlighted with numbered steps, and the guide moves on as you follow them. With **Full control** it can even do the steps for you while you watch. A guide the assistant started says so above its text (*Shown by the AI assistant*), and it cannot point at the **MCP Server** options, which decide what it may do. The same guide is available without an assistant in **Help > Show Me How...** (Shift+F1); see [Show Me How](dialogs-show-me-how).
 
 ## Good to know
 

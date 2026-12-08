@@ -16,7 +16,7 @@ Wählen Sie es unter **Extras > Optionen > [MCP-Server](de-options-mcp)**:
 
 Bei **Volle Kontrolle** ist **Vor jeder Änderung fragen** angekreuzt, solange Sie es nicht ausschalten. Dann wartet jede Bearbeitung, jedes Speichern, jeder Befehl und jede Einstellungsänderung, bis Sie eine Frage beantworten, die zeigt, was der Assistent tun will: **Zulassen**, **Ablehnen**, oder diese eine Art von Änderung bis zum Neustart von PN-Qt zulassen. **Ablehnen** ist, was die Eingabetaste auslöst, damit eine Frage, die beim Tippen erscheint, nicht versehentlich erlaubt wird.
 
-Bedenken Sie, was die Stufen bedeuten. Solange der Server läuft, können sich Programme verbinden, die Sie auf diesem Rechner gestartet haben. Sie brauchen dazu ein Token, das PN-Qt in einer Datei ablegt, die nur Sie lesen können; andere Benutzer des Rechners können sich also nicht verbinden. Mit **Nur lesen** kann der Assistent jede Datei lesen, die Sie lesen können, nicht nur die geöffneten. **Volle Kontrolle** ist so viel wie ein Terminal: Der Assistent kann Dateien überall speichern, Einstellungen ändern und Ihre Werkzeuge starten. Geben Sie sie also nur einem Assistenten, den Sie auch in Ihre Shell tippen ließen.
+Bedenken Sie, was die Stufen bedeuten. Solange der Server läuft, kann sich jedes Programm verbinden, das Sie auf diesem Rechner ausführen, nicht nur der Assistent, an den Sie denken. Sie brauchen dazu ein Token, das PN-Qt in einer Datei ablegt, die nur Sie lesen können; andere Benutzer des Rechners können sich also nicht verbinden. Mit **Nur lesen** kann der Assistent jede Datei lesen, die Sie lesen können, nicht nur die geöffneten. **Volle Kontrolle** ist so viel wie ein Terminal: Der Assistent kann Dateien überall speichern, Einstellungen ändern und Ihre Werkzeuge starten. Geben Sie sie also nur einem Assistenten, den Sie auch in Ihre Shell tippen ließen.
 
 Unabhängig von der Einstellung ist jede Bearbeitung des Assistenten ein Schritt im **Rückgängig** des Editors, und nichts wird auf die Festplatte geschrieben, bevor der Assistent das Speichern verlangt. Die MCP-Einstellungen selbst kann der Assistent nie ändern. Solange der Server läuft, zeigt die Statusleiste **MCP**, das kurz aufleuchtet, wenn der Assistent etwas tut.
 
@@ -51,14 +51,14 @@ Ist Port 7591 auf Ihrem Rechner belegt, ändern Sie **Port** auf derselben Optio
 - *„Benenne in dieser Datei `cfg` in `config` um.“* Mit **Volle Kontrolle** erscheint die Änderung in Ihrem Fenster, und Strg+Z nimmt sie zurück.
 - *„Zeig mir, was du geändert hast.“* Er öffnet ein [Vergleichsfenster](de-guides-compare-and-overlay) mit seinen Änderungen.
 - *„Führe das Build-Werkzeug aus und behebe den ersten Fehler.“* Er führt Ihre Benutzerwerkzeuge aus und liest den Bereich **Ausgabe**.
-- *„Warum scheitert dieses Skript mit `bad interpreter`?“* Er sieht sich die Bytes der Datei an, findet die Windows-Zeilenenden oder eine Byte-Order-Mark, zeigt sie Ihnen in der [Byte-Ansicht](de-guides-byte-view) und kann sie beheben.
+- *„Warum scheitert dieses Skript mit `bad interpreter`?“* Er sieht sich die Bytes der Datei an, findet die Windows-Zeilenenden oder eine Byte-Order-Mark, und zeigt sie Ihnen mit **Volle Kontrolle** in der [Byte-Ansicht](de-guides-byte-view) und behebt sie.
 - *„Beobachte das Server-Log, während ich das ausprobiere, und sag mir, was schiefgeht.“* Er [verfolgt die Datei](de-guides-follow-mode) und liest nur die Zeilen, die seit seinem letzten Blick neu sind.
 
 Zeilen, die der Assistent ändert, leuchten kurz auf und verblassen wieder, wie Änderungen von außen (**Extras > Optionen > Allgemein > Visuelle Hilfen**), sodass Sie auf einen Blick sehen, wo er bearbeitet hat.
 
 ## Zeig mir, wie
 
-Sie können den Assistenten auch fragen, wie etwas in PN-Qt selbst geht, zum Beispiel *„Wie schalte ich den Zeilenumbruch für alle neuen Fenster ein?“*. Statt die Menüs zu beschreiben, kann er darauf zeigen: Die echten Menüeinträge und Optionen werden mit nummerierten Schritten hervorgehoben, und die Anleitung geht weiter, sobald Sie ihnen folgen. Mit **Volle Kontrolle** kann er die Schritte sogar für Sie ausführen, während Sie zusehen. Dieselbe Anleitung gibt es auch ohne Assistent unter **Hilfe > Zeig mir, wie...** (Umschalt+F1); siehe [Zeig mir, wie](de-dialogs-show-me-how).
+Sie können den Assistenten auch fragen, wie etwas in PN-Qt selbst geht, zum Beispiel *„Wie schalte ich den Zeilenumbruch für alle neuen Fenster ein?“*. Statt die Menüs zu beschreiben, kann er darauf zeigen: Die echten Menüeinträge und Optionen werden mit nummerierten Schritten hervorgehoben, und die Anleitung geht weiter, sobald Sie ihnen folgen. Mit **Volle Kontrolle** kann er die Schritte sogar für Sie ausführen, während Sie zusehen. Eine Anleitung, die der Assistent gestartet hat, sagt das über ihrem Text (*Vom KI-Assistenten gezeigt*), und auf die Optionen unter **MCP-Server**, die festlegen, was er darf, kann er nicht zeigen. Dieselbe Anleitung gibt es auch ohne Assistent unter **Hilfe > Zeig mir, wie...** (Umschalt+F1); siehe [Zeig mir, wie](de-dialogs-show-me-how).
 
 ## Gut zu wissen
 

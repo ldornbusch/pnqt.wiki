@@ -22,8 +22,8 @@ The tick in **Encoding** shows how the active document is stored, and choosing a
 ### Reinterpret As
 **Encoding > Reinterpret As** reads the file's bytes again as another encoding, when the text was read wrongly: a UTF-8 file shown as ANSI has `Ã©` where `é` belongs, and **Reinterpret as UTF-8** fixes it. Unlike the choices above, this changes the text and keeps the bytes; it becomes the document's encoding, and Ctrl+Z brings the old text back. See [Looking at the bytes](guides-byte-view).
 
-### Write protect and properties
-**Write protect** locks the document against changes in the editor, so you can't edit it by accident; the file on disk is not touched, and choosing the command again unlocks it. **Properties** (Alt+Enter) shows the file's location, size and line, character and word counts, and lets you change its scheme, line endings, encoding and tab width ([File Properties](dialogs-file-properties)).
+### Write Protect and properties
+**Write Protect** locks the document against changes in the editor, so you can't edit it by accident; the file on disk is not touched, and choosing the command again unlocks it. **Properties** (Alt+Enter) shows the file's location, size and line, character and word counts, and lets you change its scheme, line endings, encoding and tab width ([File Properties](dialogs-file-properties)).
 
 ### Closing
 **Close** (Ctrl+W or Ctrl+F4) closes the active document and **Close All** closes every document, asking once about all unsaved changes in the [Save Modified](dialogs-save-modified) list. **Close Project(s)** closes the open projects, asking first if one has unsaved changes.

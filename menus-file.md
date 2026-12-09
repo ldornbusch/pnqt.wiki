@@ -11,13 +11,13 @@ The File menu is about getting documents in and out of the editor: creating, ope
 **Open** (Ctrl+O) opens one or more files; the encoding is detected for you, and if the guess is wrong you can pick one in the dialog's **Encoding** list ([Open and Save](dialogs-open-save)). **Open Project(s)** adds projects (`.pnproj`) or a project group (`.ppg`) to the [Projects pane](panes-projects), while **Open Workspace** opens a project group in place of the projects that are open now.
 
 ### Revert
-**Revert** throws away your changes and reloads the document from disk, after asking. It is greyed out for a document that has never been saved.
+**Revert** throws away your changes and reloads the document from disk, after asking. It is grayed out for a document that has never been saved.
 
 ### Saving
 **Save** (Ctrl+S) writes the document to its file, **Save As** saves it under a new name, and **Save All** (Ctrl+Shift+S) saves every document with unsaved changes. **Save Workspace As** saves the open projects as a project group, so that **Open Workspace** brings them all back together. In a Diff Result window, **Save** writes the changed side back to its file.
 
 ### Encoding and export
-The tick in **Encoding** shows how the active document is stored, and choosing another one changes how it is written the next time you save; the text itself stays the same, but the document counts as modified until then. **UTF-8** is the usual choice today, **UTF-8 with BOM** adds a byte order mark that some Windows programs expect, **UTF-16 Big Endian** and **UTF-16 Little Endian** store two bytes per character, and **ANSI** is the old one-byte character set, which cannot hold every character, so you are warned first. The [Encodings](guides-encodings) guide explains them in detail. **Export > As RTF** and **Export > As HTML** save a copy of the document with its colours, for a word processor or a web page.
+The tick in **Encoding** shows how the active document is stored, and choosing another one changes how it is written the next time you save; the text itself stays the same, but the document counts as modified until then. **UTF-8** is the usual choice today, **UTF-8 with BOM** adds a byte order mark that some Windows programs expect, **UTF-16 Big Endian** and **UTF-16 Little Endian** store two bytes per character, and **ANSI** is the old one-byte character set, which cannot hold every character, so you are warned first. The [Encodings](guides-encodings) guide explains them in detail. **Export > As RTF** and **Export > As HTML** save a copy of the document with its colors, for a word processor or a web page.
 
 ### Reinterpret As
 **Encoding > Reinterpret As** reads the file's bytes again as another encoding, when the text was read wrongly: a UTF-8 file shown as ANSI has `Ã©` where `é` belongs, and **Reinterpret as UTF-8** fixes it. Unlike the choices above, this changes the text and keeps the bytes; it becomes the document's encoding, and Ctrl+Z brings the old text back. See [Looking at the bytes](guides-byte-view).
@@ -29,7 +29,7 @@ The tick in **Encoding** shows how the active document is stored, and choosing a
 **Close** (Ctrl+W or Ctrl+F4) closes the active document and **Close All** closes every document, asking once about all unsaved changes in the [Save Modified](dialogs-save-modified) list. **Close Project(s)** closes the open projects, asking first if one has unsaved changes.
 
 ### Printing
-**Print** (Ctrl+P) prints the document with its colours; with text selected, you can print just the selection. **Print Setup** sets the paper, margins, header and footer ([Page Setup](dialogs-page-setup)).
+**Print** (Ctrl+P) prints the document with its colors; with text selected, you can print just the selection. **Print Setup** sets the paper, margins, header and footer ([Page Setup](dialogs-page-setup)).
 
 ### Recent files and sessions
 **Recent Files** and **Recent Projects** list what you opened last; pick an entry to open it again. A session remembers your open windows, their layout and any unsaved text, and named sessions let you switch between separate pieces of work: **Sessions > Save Session As** saves what is open now under a name, **Open Session** switches to a saved one (your recent sessions are listed below the commands), and **Close Session** saves the current session and closes its windows. See [Sessions](guides-sessions).

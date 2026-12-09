@@ -1,6 +1,6 @@
 # Text Clips pane
 
-**View > Windows > Text Clips** (Alt+F7) lists ready-made pieces of text for the language of the active document: code templates, HTML tags, licence headers. Double-click a clip to insert it at the caret, or type a clip's shortcut in the editor and press Tab. How clips and their fields work is explained in [Text clips](guides-text-clips).
+**View > Windows > Text Clips** (Alt+F7) lists ready-made pieces of text for the language of the active document: code templates, HTML tags, license headers. Double-click a clip to insert it at the caret, or type a clip's shortcut in the editor and press Tab. How clips and their fields work is explained in [Text clips](guides-text-clips).
 
 ### Choosing a clip
 The **Scheme** box follows the active document; pick another scheme to see or edit its clips. The clips are grouped by clip set and shown with their hint (name) and shortcut, and hovering shows a clip's text.

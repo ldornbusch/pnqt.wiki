@@ -5,7 +5,7 @@ The Edit menu changes the text of the active document: the clipboard and undo, w
 ![The Edit menu](images/en/images/menus/edit.png)
 
 ### Undo and the clipboard
-**Undo** (Ctrl+Z) takes back the last change and **Redo** (Ctrl+Y) does it again. **Cut** (Ctrl+X) and **Copy** (Ctrl+C) put the selection on the clipboard, and **Paste** (Ctrl+V) inserts it at the caret, replacing the selection. **Copy as RTF** (Ctrl+Alt+C) copies the selection with its colours and fonts, so the highlighting survives when you paste it into a word processor or an e-mail. **Clipboard Swap** (Ctrl+Shift+C) exchanges the selection with the clipboard: the selection goes to the clipboard and the clipboard's text takes its place.
+**Undo** (Ctrl+Z) takes back the last change and **Redo** (Ctrl+Y) does it again. **Cut** (Ctrl+X) and **Copy** (Ctrl+C) put the selection on the clipboard, and **Paste** (Ctrl+V) inserts it at the caret, replacing the selection. **Copy as RTF** (Ctrl+Alt+C) copies the selection with its colors and fonts, so the highlighting survives when you paste it into a word processor or an e-mail. **Clipboard Swap** (Ctrl+Shift+C) exchanges the selection with the clipboard: the selection goes to the clipboard and the clipboard's text takes its place.
 
 ### Line
 The **Line** commands work on the whole line with the caret, or on every line of the selection, so you don't have to select the line first. **Cut Line** (Ctrl+L) and **Copy Line** (Ctrl+Shift+T) put it on the clipboard, and **Delete Line** (Ctrl+Shift+L) removes it without touching the clipboard. **Duplicate Line** (Ctrl+D) inserts a copy below, **Transpose Lines** (Ctrl+T) swaps the line with the one above, and **Move Line Up** and **Move Line Down** shift it by one line.
@@ -17,7 +17,7 @@ The **Selection** commands tidy up the selected lines, or the whole document whe
 **Lowercase** (Ctrl+U) and **Uppercase** (Ctrl+Shift+U) change the letter case of the selection. **Select All** (Ctrl+A) selects the whole document.
 
 ### Comments
-The comment marks come from the document's scheme, for C++ `//` and `/* */`; with a scheme that has none, these commands are greyed out. **Comments > Line** (Ctrl+.) puts a line comment in front of each selected line, **Stream** wraps the selection in a block comment such as `/* ... */`, even inside a line, and **Block** wraps whole lines with the marks on lines of their own. **Uncomment** (Ctrl+,) removes line or block comment marks from the selection.
+The comment marks come from the document's scheme, for C++ `//` and `/* */`; with a scheme that has none, these commands are grayed out. **Comments > Line** (Ctrl+.) puts a line comment in front of each selected line, **Stream** wraps the selection in a block comment such as `/* ... */`, even inside a line, and **Block** wraps whole lines with the marks on lines of their own. **Uncomment** (Ctrl+,) removes line or block comment marks from the selection.
 
 ### Tabs and spaces
 **Convert Tabs to Spaces** replaces every tab with spaces and keeps the columns, using the window's tab width. **Convert Spaces to Tabs** goes the other way: spaces in the indentation become tabs wherever they fill a whole tab width.

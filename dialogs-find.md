@@ -9,7 +9,7 @@ One dialog with four tabs: **Find** (Ctrl+F), **Replace** (Ctrl+R or Ctrl+H), **
 **Match whole word only** finds the text only as a whole word, **Match case** makes upper and lower case count, and **Search up** searches towards the start of the document. **Regular expression** treats **Find what** as a Perl-compatible pattern with `\d`, `\w`, groups and look-around; the [Regular expressions](guides-regular-expressions) guide explains them. **Allow backslash expressions** lets plain text contain `\n`, `\t`, `\r`, `\\` and `\xHH`.
 
 ### Where to search
-On the **Find** and **Replace** tabs, the **Search** box sets what is searched: the **Current document**, **All open documents** one after the other, or the open documents of the **Current project** (greyed out without an open project). **In selection** makes **Replace All** and **Mark All** work only inside the selection.
+On the **Find** and **Replace** tabs, the **Search** box sets what is searched: the **Current document**, **All open documents** one after the other, or the open documents of the **Current project** (grayed out without an open project). **In selection** makes **Replace All** and **Mark All** work only inside the selection.
 
 ### Searching in files
 On the two Files tabs, **Find where** is a folder you type or pick with the **...** button, the current file's folder, the open files or the active project, and **File types** takes masks such as `*.cpp;*.h` (`*.*` for every file). **Search subdirectories** includes the folders inside it, and **Include hidden** also searches hidden files and folders such as `.git`. With **Keep backup copies**, Replace in Files saves the original of each changed file next to it as `<name>.bak`.

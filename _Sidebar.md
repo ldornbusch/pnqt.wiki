@@ -61,7 +61,7 @@
 - [Editing](options-editor-editing)
 - [Extensions](options-extensions)
 - [Files](options-files)
-- [Fonts and Colours](options-styles)
+- [Fonts and Colors](options-styles)
 - [General](options-general)
 - [Integration](options-integration)
 - [Interface](options-general-interface)

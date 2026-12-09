@@ -11,4 +11,4 @@ The Help menu opens this help and shows you where things are in PN-Qt. You can a
 These commands open a page in your web browser. **PN-Qt Home Page** is the project on GitHub and **Online Help** this help in the project wiki. **Original PN on Github** shows the original Programmer's Notepad that PN-Qt is based on. **Check for Updates** opens the list of releases, so you can compare the newest version with yours, and **Report a bug** opens the issue tracker, where you can report a problem or suggest an idea.
 
 ### About
-**About PN-Qt** shows the current version and licence of the app.
+**About PN-Qt** shows the current version and license of the app.
